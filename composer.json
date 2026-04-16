@@ -1,0 +1,6 @@
+{
+    "name": "dell/projet_clubs-main",
+    "require": {
+        "predis/predis": "^3.4"
+    }
+}
